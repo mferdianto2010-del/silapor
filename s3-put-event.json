@@ -1,0 +1,12 @@
+{
+  "Records": [
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": { "name": "silapor-upload-KODE" },
+        "object": { "key": "foto/uji-coba.jpg" }
+      }
+    }
+  ]
+}
